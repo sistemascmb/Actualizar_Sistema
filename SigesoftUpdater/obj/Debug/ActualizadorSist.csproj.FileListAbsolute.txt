@@ -1,0 +1,13 @@
+D:\DEV\ACTUALIZA\SigesoftUpdater\SigesoftUpdater\obj\Debug\LoadingClass.frmUpdater.resources
+D:\DEV\ACTUALIZA\SigesoftUpdater\SigesoftUpdater\obj\Debug\LoadingClass.LoadingForm.resources
+D:\DEV\ACTUALIZA\SigesoftUpdater\SigesoftUpdater\obj\Debug\LoadingClass.Properties.Resources.resources
+D:\DEV\ACTUALIZA\SigesoftUpdater\SigesoftUpdater\obj\Debug\ActualizadorSist.csproj.GenerateResource.Cache
+D:\DEV\ACTUALIZA\SigesoftUpdater\SigesoftUpdater\bin\Debug\ActualizadorSist.exe.config
+D:\DEV\ACTUALIZA\SigesoftUpdater\SigesoftUpdater\bin\Debug\ActualizadorSist.exe
+D:\DEV\ACTUALIZA\SigesoftUpdater\SigesoftUpdater\bin\Debug\ActualizadorSist.pdb
+D:\DEV\ACTUALIZA\SigesoftUpdater\SigesoftUpdater\obj\Debug\ActualizadorSist.csprojResolveAssemblyReference.cache
+D:\DEV\ACTUALIZA\SigesoftUpdater\SigesoftUpdater\obj\Debug\ActualizadorSist.exe
+D:\DEV\ACTUALIZA\SigesoftUpdater\SigesoftUpdater\obj\Debug\ActualizadorSist.pdb
+D:\DEV\ACTUALIZA\ActualizadorSistema\SigesoftUpdater\bin\Debug\ActualizadorSist.exe.config
+D:\DEV\ACTUALIZA\ActualizadorSistema\SigesoftUpdater\obj\Debug\ActualizadorSist.exe
+D:\DEV\ACTUALIZA\ActualizadorSistema\SigesoftUpdater\obj\Debug\ActualizadorSist.pdb

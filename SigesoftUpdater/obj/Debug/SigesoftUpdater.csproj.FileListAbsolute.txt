@@ -1,0 +1,39 @@
+C:\Users\walte\Documents\Visual Studio 2012\Projects\SigesoftUpdater\SigesoftUpdater\bin\Debug\SigesoftUpdater.exe.config
+C:\Users\walte\Documents\Visual Studio 2012\Projects\SigesoftUpdater\SigesoftUpdater\bin\Debug\SigesoftUpdater.exe
+C:\Users\walte\Documents\Visual Studio 2012\Projects\SigesoftUpdater\SigesoftUpdater\bin\Debug\SigesoftUpdater.pdb
+C:\Users\walte\Documents\Visual Studio 2012\Projects\SigesoftUpdater\SigesoftUpdater\obj\Debug\LoadingClass.frmUpdater.resources
+C:\Users\walte\Documents\Visual Studio 2012\Projects\SigesoftUpdater\SigesoftUpdater\obj\Debug\LoadingClass.LoadingForm.resources
+C:\Users\walte\Documents\Visual Studio 2012\Projects\SigesoftUpdater\SigesoftUpdater\obj\Debug\LoadingClass.Properties.Resources.resources
+C:\Users\walte\Documents\Visual Studio 2012\Projects\SigesoftUpdater\SigesoftUpdater\obj\Debug\SigesoftUpdater.csproj.GenerateResource.Cache
+C:\Users\walte\Documents\Visual Studio 2012\Projects\SigesoftUpdater\SigesoftUpdater\obj\Debug\SigesoftUpdater.exe
+C:\Users\walte\Documents\Visual Studio 2012\Projects\SigesoftUpdater\SigesoftUpdater\obj\Debug\SigesoftUpdater.pdb
+C:\Users\walte\Documents\Visual Studio 2012\Projects\SigesoftUpdater\SigesoftUpdater\obj\Debug\SigesoftUpdater.csprojResolveAssemblyReference.cache
+C:\Users\armio\Desktop\ACTUALIZA\SigesoftUpdater\SigesoftUpdater\bin\Debug\SigesoftUpdater.exe.config
+C:\Users\armio\Desktop\ACTUALIZA\SigesoftUpdater\SigesoftUpdater\bin\Debug\SigesoftUpdater.exe
+C:\Users\armio\Desktop\ACTUALIZA\SigesoftUpdater\SigesoftUpdater\bin\Debug\SigesoftUpdater.pdb
+C:\Users\armio\Desktop\ACTUALIZA\SigesoftUpdater\SigesoftUpdater\obj\Debug\SigesoftUpdater.csprojResolveAssemblyReference.cache
+C:\Users\armio\Desktop\ACTUALIZA\SigesoftUpdater\SigesoftUpdater\obj\Debug\LoadingClass.frmUpdater.resources
+C:\Users\armio\Desktop\ACTUALIZA\SigesoftUpdater\SigesoftUpdater\obj\Debug\LoadingClass.LoadingForm.resources
+C:\Users\armio\Desktop\ACTUALIZA\SigesoftUpdater\SigesoftUpdater\obj\Debug\LoadingClass.Properties.Resources.resources
+C:\Users\armio\Desktop\ACTUALIZA\SigesoftUpdater\SigesoftUpdater\obj\Debug\SigesoftUpdater.csproj.GenerateResource.Cache
+C:\Users\armio\Desktop\ACTUALIZA\SigesoftUpdater\SigesoftUpdater\obj\Debug\SigesoftUpdater.exe
+C:\Users\armio\Desktop\ACTUALIZA\SigesoftUpdater\SigesoftUpdater\obj\Debug\SigesoftUpdater.pdb
+D:\WORK\DESARROLLO\ACTUALIZA\SigesoftUpdater\SigesoftUpdater\bin\Debug\SigesoftUpdater.exe.config
+D:\WORK\DESARROLLO\ACTUALIZA\SigesoftUpdater\SigesoftUpdater\bin\Debug\SigesoftUpdater.exe
+D:\WORK\DESARROLLO\ACTUALIZA\SigesoftUpdater\SigesoftUpdater\bin\Debug\SigesoftUpdater.pdb
+D:\WORK\DESARROLLO\ACTUALIZA\SigesoftUpdater\SigesoftUpdater\obj\Debug\LoadingClass.frmUpdater.resources
+D:\WORK\DESARROLLO\ACTUALIZA\SigesoftUpdater\SigesoftUpdater\obj\Debug\LoadingClass.LoadingForm.resources
+D:\WORK\DESARROLLO\ACTUALIZA\SigesoftUpdater\SigesoftUpdater\obj\Debug\LoadingClass.Properties.Resources.resources
+D:\WORK\DESARROLLO\ACTUALIZA\SigesoftUpdater\SigesoftUpdater\obj\Debug\SigesoftUpdater.csproj.GenerateResource.Cache
+D:\WORK\DESARROLLO\ACTUALIZA\SigesoftUpdater\SigesoftUpdater\obj\Debug\SigesoftUpdater.exe
+D:\WORK\DESARROLLO\ACTUALIZA\SigesoftUpdater\SigesoftUpdater\obj\Debug\SigesoftUpdater.pdb
+D:\DEV\ACTUALIZA\SigesoftUpdater\SigesoftUpdater\bin\Debug\SigesoftUpdater.exe.config
+D:\DEV\ACTUALIZA\SigesoftUpdater\SigesoftUpdater\obj\Debug\SigesoftUpdater.exe
+D:\DEV\ACTUALIZA\SigesoftUpdater\SigesoftUpdater\obj\Debug\SigesoftUpdater.pdb
+D:\DEV\ACTUALIZA\SigesoftUpdater\SigesoftUpdater\bin\Debug\SigesoftUpdater.exe
+D:\DEV\ACTUALIZA\SigesoftUpdater\SigesoftUpdater\bin\Debug\SigesoftUpdater.pdb
+D:\DEV\ACTUALIZA\SigesoftUpdater\SigesoftUpdater\obj\Debug\SigesoftUpdater.csprojResolveAssemblyReference.cache
+D:\DEV\ACTUALIZA\SigesoftUpdater\SigesoftUpdater\obj\Debug\LoadingClass.frmUpdater.resources
+D:\DEV\ACTUALIZA\SigesoftUpdater\SigesoftUpdater\obj\Debug\LoadingClass.LoadingForm.resources
+D:\DEV\ACTUALIZA\SigesoftUpdater\SigesoftUpdater\obj\Debug\LoadingClass.Properties.Resources.resources
+D:\DEV\ACTUALIZA\SigesoftUpdater\SigesoftUpdater\obj\Debug\SigesoftUpdater.csproj.GenerateResource.Cache
